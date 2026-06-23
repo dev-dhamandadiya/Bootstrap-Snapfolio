@@ -1,0 +1,208 @@
+ /* ===============================
+   MOBILE RESPONSIVE ONLY
+   (max-width: 768px)
+================================ */
+@media (max-width: 768px) {
+
+  /* MAIN LAYOUT FIX */
+  main,
+  footer {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  /* HEADER */
+  .header .header-wapper {
+    padding: 10px;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    padding-top: 3rem;
+    padding-bottom: 60px;
+    text-align: center;
+  }
+
+  .hero .hero-content h1::after,
+  .hero .hero-content h3 span::after {
+    width: 60%;
+  }
+
+  .hero .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero .hero-img {
+    margin-top: 30px;
+  }
+
+  .hero .hero-img img {
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+  }
+
+  /* FLOATING BACKGROUND HIDE */
+  .hero .back-ground .circle-bg-1,
+  .hero .back-ground .circle-bg-2 {
+    display: none;
+  }
+
+  /* ABOUT SECTION */
+  .about .about-wrapper {
+    padding: 1.5rem;
+  }
+
+  .about .about-wrapper .about-header .about-images {
+    width: 120px;
+    height: 120px;
+  }
+
+  /* STATS SECTION */
+  .stats {
+    padding: 40px 0;
+  }
+
+  .stats .stats-wrapper {
+    padding: 40px 20px;
+  }
+
+  /* SKILL SECTION */
+  .skill .skill-category {
+    padding: 20px;
+  }
+
+  /* RESUME */
+  .resume .resume-side {
+    margin-bottom: 30px;
+  }
+
+  .resume .resume-side .profile-img img {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* PORTFOLIO */
+  .portfolio .portfolio-wrap img {
+    height: auto;
+  }
+
+  /* SERVICE SECTION */
+  .service .service-content .service-intro h2 {
+    font-size: 32px;
+  }
+
+  .service .service-card {
+    padding: 30px 20px;
+  }
+
+  /* TESTIMONIAL */
+  .testimonial {
+    margin-left: 0;
+  }
+
+  .testimonial .testimonial-content {
+    padding: 1.5rem;
+  }
+
+  /* CONTACT SECTION */
+  .contact .info-box,
+  .contact .contact-form {
+    padding: 2rem;
+  }
+
+  /* FOOTER */
+  footer .credits {
+    font-size: 12px;
+  }
+}
+
+ 
+ @media (max-width: 768px) {
+
+  main {
+    margin-left: 0 !important;
+  }
+
+  /* Hero */
+  .hero .row {
+    flex-direction: column-reverse;
+  }
+
+  .hero-content {
+    padding: 2rem !important;
+    text-align: center;
+  }
+
+  /* About */
+  .about .row {
+    flex-direction: column;
+  }
+
+  /* Resume */
+  .resume-side {
+    margin-bottom: 3rem;
+  }
+
+  /* Portfolio grid */
+  .portfolio .col-lg-3 {
+    width: 100%;
+  }
+
+  .portfolio .col-lg-9 {
+    width: 100%;
+  }
+
+  /* Testimonials */
+  .testimonial-item {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 992px) {
+
+  /* Sidebar becomes overlay */
+  header {
+    width: 260px;
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  .navbar-collapse {
+    background-color: #111;
+    padding: 1rem;
+    border-radius: 12px;
+  }
+
+  /* Hero image resize */
+  .hero-img img {
+    height: 300px;
+  }
+
+  /* Stats */
+  .stats-wrapper {
+    margin-bottom: 1.5rem;
+  }
+
+  /* Services */
+  .service-card {
+    margin-bottom: 2rem;
+  }
+}
+@media (min-width: 1200px) {
+
+  /* Sidebar fixed */
+  main {
+    margin-left: 300px;
+  }
+
+  header {
+    width: 300px;
+  }
+
+  .hero-img img {
+    height: 380px;
+  }
+}
